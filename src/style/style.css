@@ -1,1 +1,27 @@
 @import url(./global.css);
+/* HEADER */
+header{
+ display: flex; 
+ justify-content: space-around ;
+ align-items: center;
+ width: fit-content ;
+ background-color: var(--header-color-glass);  
+ padding: 0px 40px;
+ margin: 30px auto;
+ border-radius: 15px; ;
+}
+
+.HeaderNavigation{
+    display: flex;
+    gap: 80px;
+    align-items: center;
+}
+
+.ItensNavigations{
+    display: flex;
+    gap:20px;
+}
+.ItensNavigations a{
+    font-family: var(--font-buttom);
+}
+
