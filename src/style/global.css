@@ -1,14 +1,50 @@
 *{
     border:0;
-    pading:0;
+    padding:0;
     margin:0;
     text-decoration: none;
-    list-style: 0;
+    list-style: none;
     box-sizing:border-box ;
 
 }
 
 :root{
+    
+    --background-color-primary: #eff2ef;
+    --background-color-secondary:#F4F1EC;
+    --header-color-glass:rgba(250, 247, 242, 0.5);
+
+    --foreground-primary-color: #4C9352;
+    --foreground-secondary-color: #D9822B;
+
+    --card-surface: #e0d3ba;
+
+    --border-subtle: #E3DDD1;
+
+    --text-primary-color: #000A24;
+    --buttom-color: #D9D9D9;
+    --caption-color: #A19090;
+
+
+    --font-size-h1: 43px;
+    --font-size-h2: 35px;
+    --font-size-h3: 28px;
+    
+    --font-size-body:16px;
+
+    --font-size-buttom:16px;
+
+    --font-size-caption:12px;
 
     
+    --font-title:"Lemon", serif;
+
+    --font-body:"Itim", cursive;
+
+    --font-buttom: "Mada", sans-serif;
+
+    --font-caption:"Jost", sans-serif;
+
+
+
 }
